@@ -59,14 +59,6 @@ Drop one script tag and any website becomes a feedback canvas. Clients pin comme
 
 [**Website**](https://pinwren.xride-labs.in) · [**Code**](https://github.com/Krithik-m-codes/pinwren)
 
-### 🧪 [Loom](https://loom.xride-labs.in) — three load-test engines, one sane UI
-
-A local-first desktop lab that puts Locust, Goose, and k6 behind the same interface. Author scenarios, run them, and watch normalized telemetry instead of juggling three terminals and four spreadsheet exports.
-
-`Tauri 2` · `Rust` · `React 19` · `Vite` · `Monaco` · `SQLite`
-
-[**Website**](https://loom.xride-labs.in) · [**Code**](https://github.com/Krithik-m-codes/loom)
-
 ---
 
 ## 🧪 The rest of the lab
